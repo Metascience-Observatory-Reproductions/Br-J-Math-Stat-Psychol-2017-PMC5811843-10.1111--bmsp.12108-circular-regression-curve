@@ -1,0 +1,19 @@
+axis,tick_pt,tick_label
+Predictor,124.190,-5
+Predictor,147.779,-4
+Predictor,171.373,-3
+Predictor,194.968,-2
+Predictor,218.557,-1
+Predictor,242.151,0
+Predictor,265.746,1
+Predictor,289.335,2
+Predictor,312.929,3
+Predictor,336.524,4
+Predictor,360.113,5
+Circular outcome,559.899,-180
+Circular outcome,543.356,-120
+Circular outcome,526.813,-60
+Circular outcome,510.270,0
+Circular outcome,493.728,60
+Circular outcome,477.185,120
+Circular outcome,460.643,180
